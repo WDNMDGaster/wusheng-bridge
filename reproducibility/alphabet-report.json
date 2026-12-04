@@ -1,0 +1,639 @@
+{
+  "task": "本人A–Z",
+  "split": "leave_one_session_out_whole_original_trial",
+  "metrics": {
+    "correct": 24,
+    "wrong": 80,
+    "reject": 0,
+    "total": 104,
+    "accuracy": 0.23076923076923078
+  },
+  "candidate_index": 76768,
+  "score_type": "历史搜索候选，待新会话验证",
+  "predictions": [
+    {
+      "truth": "A",
+      "prediction": "V",
+      "trial_id": "AZ-001",
+      "session_id": "S1"
+    },
+    {
+      "truth": "I",
+      "prediction": "I",
+      "trial_id": "AZ-002",
+      "session_id": "S1"
+    },
+    {
+      "truth": "H",
+      "prediction": "M",
+      "trial_id": "AZ-003",
+      "session_id": "S1"
+    },
+    {
+      "truth": "X",
+      "prediction": "M",
+      "trial_id": "AZ-004",
+      "session_id": "S1"
+    },
+    {
+      "truth": "N",
+      "prediction": "Q",
+      "trial_id": "AZ-005",
+      "session_id": "S1"
+    },
+    {
+      "truth": "O",
+      "prediction": "O",
+      "trial_id": "AZ-006",
+      "session_id": "S1"
+    },
+    {
+      "truth": "S",
+      "prediction": "X",
+      "trial_id": "AZ-007",
+      "session_id": "S1"
+    },
+    {
+      "truth": "E",
+      "prediction": "G",
+      "trial_id": "AZ-008",
+      "session_id": "S1"
+    },
+    {
+      "truth": "F",
+      "prediction": "F",
+      "trial_id": "AZ-009",
+      "session_id": "S1"
+    },
+    {
+      "truth": "W",
+      "prediction": "W",
+      "trial_id": "AZ-010",
+      "session_id": "S1"
+    },
+    {
+      "truth": "Z",
+      "prediction": "X",
+      "trial_id": "AZ-011",
+      "session_id": "S1"
+    },
+    {
+      "truth": "B",
+      "prediction": "M",
+      "trial_id": "AZ-012",
+      "session_id": "S1"
+    },
+    {
+      "truth": "K",
+      "prediction": "X",
+      "trial_id": "AZ-013",
+      "session_id": "S1"
+    },
+    {
+      "truth": "C",
+      "prediction": "U",
+      "trial_id": "AZ-014",
+      "session_id": "S1"
+    },
+    {
+      "truth": "G",
+      "prediction": "W",
+      "trial_id": "AZ-015",
+      "session_id": "S1"
+    },
+    {
+      "truth": "Q",
+      "prediction": "Q",
+      "trial_id": "AZ-016",
+      "session_id": "S1"
+    },
+    {
+      "truth": "J",
+      "prediction": "J",
+      "trial_id": "AZ-017",
+      "session_id": "S1"
+    },
+    {
+      "truth": "R",
+      "prediction": "G",
+      "trial_id": "AZ-018",
+      "session_id": "S1"
+    },
+    {
+      "truth": "V",
+      "prediction": "R",
+      "trial_id": "AZ-019",
+      "session_id": "S1"
+    },
+    {
+      "truth": "T",
+      "prediction": "Z",
+      "trial_id": "AZ-020",
+      "session_id": "S1"
+    },
+    {
+      "truth": "U",
+      "prediction": "P",
+      "trial_id": "AZ-021",
+      "session_id": "S1"
+    },
+    {
+      "truth": "M",
+      "prediction": "T",
+      "trial_id": "AZ-022",
+      "session_id": "S1"
+    },
+    {
+      "truth": "P",
+      "prediction": "B",
+      "trial_id": "AZ-023",
+      "session_id": "S1"
+    },
+    {
+      "truth": "L",
+      "prediction": "F",
+      "trial_id": "AZ-024",
+      "session_id": "S1"
+    },
+    {
+      "truth": "D",
+      "prediction": "D",
+      "trial_id": "AZ-025",
+      "session_id": "S1"
+    },
+    {
+      "truth": "Y",
+      "prediction": "A",
+      "trial_id": "AZ-026",
+      "session_id": "S1"
+    },
+    {
+      "truth": "W",
+      "prediction": "H",
+      "trial_id": "AZ-027",
+      "session_id": "S1"
+    },
+    {
+      "truth": "I",
+      "prediction": "Y",
+      "trial_id": "AZ-028",
+      "session_id": "S1"
+    },
+    {
+      "truth": "Y",
+      "prediction": "Y",
+      "trial_id": "AZ-029",
+      "session_id": "S1"
+    },
+    {
+      "truth": "H",
+      "prediction": "J",
+      "trial_id": "AZ-030",
+      "session_id": "S1"
+    },
+    {
+      "truth": "F",
+      "prediction": "F",
+      "trial_id": "AZ-031",
+      "session_id": "S1"
+    },
+    {
+      "truth": "O",
+      "prediction": "L",
+      "trial_id": "AZ-032",
+      "session_id": "S1"
+    },
+    {
+      "truth": "R",
+      "prediction": "M",
+      "trial_id": "AZ-033",
+      "session_id": "S1"
+    },
+    {
+      "truth": "D",
+      "prediction": "A",
+      "trial_id": "AZ-034",
+      "session_id": "S1"
+    },
+    {
+      "truth": "V",
+      "prediction": "Y",
+      "trial_id": "AZ-035",
+      "session_id": "S1"
+    },
+    {
+      "truth": "N",
+      "prediction": "J",
+      "trial_id": "AZ-036",
+      "session_id": "S1"
+    },
+    {
+      "truth": "B",
+      "prediction": "Y",
+      "trial_id": "AZ-037",
+      "session_id": "S1"
+    },
+    {
+      "truth": "E",
+      "prediction": "H",
+      "trial_id": "AZ-038",
+      "session_id": "S1"
+    },
+    {
+      "truth": "M",
+      "prediction": "O",
+      "trial_id": "AZ-039",
+      "session_id": "S1"
+    },
+    {
+      "truth": "P",
+      "prediction": "P",
+      "trial_id": "AZ-040",
+      "session_id": "S1"
+    },
+    {
+      "truth": "J",
+      "prediction": "J",
+      "trial_id": "AZ-041",
+      "session_id": "S1"
+    },
+    {
+      "truth": "A",
+      "prediction": "I",
+      "trial_id": "AZ-042",
+      "session_id": "S1"
+    },
+    {
+      "truth": "U",
+      "prediction": "D",
+      "trial_id": "AZ-043",
+      "session_id": "S1"
+    },
+    {
+      "truth": "T",
+      "prediction": "T",
+      "trial_id": "AZ-044",
+      "session_id": "S1"
+    },
+    {
+      "truth": "K",
+      "prediction": "P",
+      "trial_id": "AZ-045",
+      "session_id": "S1"
+    },
+    {
+      "truth": "S",
+      "prediction": "H",
+      "trial_id": "AZ-046",
+      "session_id": "S1"
+    },
+    {
+      "truth": "X",
+      "prediction": "F",
+      "trial_id": "AZ-047",
+      "session_id": "S1"
+    },
+    {
+      "truth": "C",
+      "prediction": "M",
+      "trial_id": "AZ-048",
+      "session_id": "S1"
+    },
+    {
+      "truth": "G",
+      "prediction": "P",
+      "trial_id": "AZ-049",
+      "session_id": "S1"
+    },
+    {
+      "truth": "Q",
+      "prediction": "Q",
+      "trial_id": "AZ-050",
+      "session_id": "S1"
+    },
+    {
+      "truth": "Z",
+      "prediction": "I",
+      "trial_id": "AZ-051",
+      "session_id": "S1"
+    },
+    {
+      "truth": "L",
+      "prediction": "B",
+      "trial_id": "AZ-052",
+      "session_id": "S1"
+    },
+    {
+      "truth": "T",
+      "prediction": "C",
+      "trial_id": "AZ-053",
+      "session_id": "S2"
+    },
+    {
+      "truth": "R",
+      "prediction": "L",
+      "trial_id": "AZ-054",
+      "session_id": "S2"
+    },
+    {
+      "truth": "B",
+      "prediction": "Z",
+      "trial_id": "AZ-055",
+      "session_id": "S2"
+    },
+    {
+      "truth": "V",
+      "prediction": "E",
+      "trial_id": "AZ-056",
+      "session_id": "S2"
+    },
+    {
+      "truth": "A",
+      "prediction": "K",
+      "trial_id": "AZ-057",
+      "session_id": "S2"
+    },
+    {
+      "truth": "Z",
+      "prediction": "T",
+      "trial_id": "AZ-058",
+      "session_id": "S2"
+    },
+    {
+      "truth": "U",
+      "prediction": "Q",
+      "trial_id": "AZ-059",
+      "session_id": "S2"
+    },
+    {
+      "truth": "H",
+      "prediction": "R",
+      "trial_id": "AZ-060",
+      "session_id": "S2"
+    },
+    {
+      "truth": "I",
+      "prediction": "X",
+      "trial_id": "AZ-061",
+      "session_id": "S2"
+    },
+    {
+      "truth": "G",
+      "prediction": "K",
+      "trial_id": "AZ-062",
+      "session_id": "S2"
+    },
+    {
+      "truth": "Q",
+      "prediction": "N",
+      "trial_id": "AZ-063",
+      "session_id": "S2"
+    },
+    {
+      "truth": "W",
+      "prediction": "W",
+      "trial_id": "AZ-064",
+      "session_id": "S2"
+    },
+    {
+      "truth": "D",
+      "prediction": "W",
+      "trial_id": "AZ-065",
+      "session_id": "S2"
+    },
+    {
+      "truth": "K",
+      "prediction": "X",
+      "trial_id": "AZ-066",
+      "session_id": "S2"
+    },
+    {
+      "truth": "L",
+      "prediction": "V",
+      "trial_id": "AZ-067",
+      "session_id": "S2"
+    },
+    {
+      "truth": "J",
+      "prediction": "P",
+      "trial_id": "AZ-068",
+      "session_id": "S2"
+    },
+    {
+      "truth": "O",
+      "prediction": "T",
+      "trial_id": "AZ-069",
+      "session_id": "S2"
+    },
+    {
+      "truth": "P",
+      "prediction": "P",
+      "trial_id": "AZ-070",
+      "session_id": "S2"
+    },
+    {
+      "truth": "C",
+      "prediction": "R",
+      "trial_id": "AZ-071",
+      "session_id": "S2"
+    },
+    {
+      "truth": "M",
+      "prediction": "I",
+      "trial_id": "AZ-072",
+      "session_id": "S2"
+    },
+    {
+      "truth": "N",
+      "prediction": "I",
+      "trial_id": "AZ-073",
+      "session_id": "S2"
+    },
+    {
+      "truth": "Y",
+      "prediction": "Y",
+      "trial_id": "AZ-074",
+      "session_id": "S2"
+    },
+    {
+      "truth": "S",
+      "prediction": "P",
+      "trial_id": "AZ-075",
+      "session_id": "S2"
+    },
+    {
+      "truth": "E",
+      "prediction": "I",
+      "trial_id": "AZ-076",
+      "session_id": "S2"
+    },
+    {
+      "truth": "F",
+      "prediction": "F",
+      "trial_id": "AZ-077",
+      "session_id": "S2"
+    },
+    {
+      "truth": "X",
+      "prediction": "S",
+      "trial_id": "AZ-078",
+      "session_id": "S2"
+    },
+    {
+      "truth": "R",
+      "prediction": "S",
+      "trial_id": "AZ-079",
+      "session_id": "S3"
+    },
+    {
+      "truth": "P",
+      "prediction": "G",
+      "trial_id": "AZ-080",
+      "session_id": "S3"
+    },
+    {
+      "truth": "C",
+      "prediction": "C",
+      "trial_id": "AZ-081",
+      "session_id": "S3"
+    },
+    {
+      "truth": "J",
+      "prediction": "H",
+      "trial_id": "AZ-082",
+      "session_id": "S3"
+    },
+    {
+      "truth": "F",
+      "prediction": "C",
+      "trial_id": "AZ-083",
+      "session_id": "S3"
+    },
+    {
+      "truth": "D",
+      "prediction": "N",
+      "trial_id": "AZ-084",
+      "session_id": "S3"
+    },
+    {
+      "truth": "L",
+      "prediction": "W",
+      "trial_id": "AZ-085",
+      "session_id": "S3"
+    },
+    {
+      "truth": "N",
+      "prediction": "W",
+      "trial_id": "AZ-086",
+      "session_id": "S3"
+    },
+    {
+      "truth": "A",
+      "prediction": "W",
+      "trial_id": "AZ-087",
+      "session_id": "S3"
+    },
+    {
+      "truth": "H",
+      "prediction": "H",
+      "trial_id": "AZ-088",
+      "session_id": "S3"
+    },
+    {
+      "truth": "S",
+      "prediction": "Y",
+      "trial_id": "AZ-089",
+      "session_id": "S3"
+    },
+    {
+      "truth": "K",
+      "prediction": "Q",
+      "trial_id": "AZ-090",
+      "session_id": "S3"
+    },
+    {
+      "truth": "U",
+      "prediction": "U",
+      "trial_id": "AZ-091",
+      "session_id": "S3"
+    },
+    {
+      "truth": "T",
+      "prediction": "Q",
+      "trial_id": "AZ-092",
+      "session_id": "S3"
+    },
+    {
+      "truth": "Q",
+      "prediction": "B",
+      "trial_id": "AZ-093",
+      "session_id": "S3"
+    },
+    {
+      "truth": "M",
+      "prediction": "H",
+      "trial_id": "AZ-094",
+      "session_id": "S3"
+    },
+    {
+      "truth": "X",
+      "prediction": "A",
+      "trial_id": "AZ-095",
+      "session_id": "S3"
+    },
+    {
+      "truth": "I",
+      "prediction": "H",
+      "trial_id": "AZ-096",
+      "session_id": "S3"
+    },
+    {
+      "truth": "Z",
+      "prediction": "G",
+      "trial_id": "AZ-097",
+      "session_id": "S3"
+    },
+    {
+      "truth": "G",
+      "prediction": "U",
+      "trial_id": "AZ-098",
+      "session_id": "S3"
+    },
+    {
+      "truth": "V",
+      "prediction": "V",
+      "trial_id": "AZ-099",
+      "session_id": "S3"
+    },
+    {
+      "truth": "B",
+      "prediction": "B",
+      "trial_id": "AZ-100",
+      "session_id": "S3"
+    },
+    {
+      "truth": "E",
+      "prediction": "H",
+      "trial_id": "AZ-101",
+      "session_id": "S3"
+    },
+    {
+      "truth": "O",
+      "prediction": "O",
+      "trial_id": "AZ-102",
+      "session_id": "S3"
+    },
+    {
+      "truth": "Y",
+      "prediction": "I",
+      "trial_id": "AZ-103",
+      "session_id": "S3"
+    },
+    {
+      "truth": "W",
+      "prediction": "W",
+      "trial_id": "AZ-104",
+      "session_id": "S3"
+    }
+  ]
+}

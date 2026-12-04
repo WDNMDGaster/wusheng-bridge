@@ -1,0 +1,328 @@
+{
+  "task": "basic",
+  "class_count": 3,
+  "total": 29,
+  "split": "leave_one_session_out_whole_original_trial",
+  "score_type": "repeated-search candidate, NOT frozen independent validation or live accuracy",
+  "metrics": {
+    "correct": 25,
+    "wrong": 4,
+    "reject": 0,
+    "total": 29,
+    "accuracy": 0.8620689655172413,
+    "coverage": 1.0
+  },
+  "candidate_index": 13624,
+  "config": {
+    "features": [
+      "early:average:cov:5"
+    ],
+    "columns": [
+      0,
+      1,
+      3,
+      7,
+      11,
+      13,
+      15,
+      16,
+      17,
+      22,
+      23,
+      28,
+      29,
+      30,
+      32,
+      34,
+      35,
+      36,
+      41,
+      43,
+      46,
+      47,
+      49,
+      50,
+      53,
+      56,
+      57,
+      59,
+      65,
+      66,
+      67,
+      69,
+      73,
+      74,
+      76,
+      80,
+      82,
+      83,
+      84,
+      87,
+      88,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      100,
+      102,
+      105,
+      106,
+      110,
+      114,
+      116,
+      117,
+      118,
+      120,
+      126,
+      131,
+      132,
+      133,
+      134,
+      137,
+      141,
+      142,
+      143,
+      145,
+      148,
+      152,
+      155,
+      157,
+      158,
+      160,
+      167,
+      168,
+      170,
+      171,
+      172,
+      175,
+      179,
+      181,
+      182,
+      183,
+      185,
+      186,
+      188,
+      190,
+      195,
+      201,
+      202,
+      205,
+      207,
+      208,
+      213,
+      214,
+      216,
+      217,
+      218,
+      220,
+      224,
+      225,
+      226,
+      228,
+      231,
+      234,
+      235,
+      237,
+      238,
+      240,
+      241,
+      242,
+      243,
+      245,
+      249
+    ],
+    "algorithm": "logistic",
+    "strength": 0.02445775583954459,
+    "pca": 0,
+    "hard_repeat": 0,
+    "shrinkage": 0.3983928538768401,
+    "gamma": 0.03791284268660134,
+    "neighbors": 1,
+    "max_features": 0.7521735524356767,
+    "leaf": 2
+  },
+  "predictions": [
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-001",
+      "session_id": "S1"
+    },
+    {
+      "truth": "帮",
+      "prediction": "歇",
+      "trial_id": "SEM-002",
+      "session_id": "S1"
+    },
+    {
+      "truth": "帮",
+      "prediction": "歇",
+      "trial_id": "SEM-003",
+      "session_id": "S1"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-004",
+      "session_id": "S1"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-005",
+      "session_id": "S1"
+    },
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-006",
+      "session_id": "S1"
+    },
+    {
+      "truth": "帮",
+      "prediction": "帮",
+      "trial_id": "SEM-007",
+      "session_id": "S1"
+    },
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-008",
+      "session_id": "S1"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-009",
+      "session_id": "S1"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-010",
+      "session_id": "S2"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-011",
+      "session_id": "S2"
+    },
+    {
+      "truth": "帮",
+      "prediction": "帮",
+      "trial_id": "SEM-012",
+      "session_id": "S2"
+    },
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-013",
+      "session_id": "S2"
+    },
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-014",
+      "session_id": "S2"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-015",
+      "session_id": "S2"
+    },
+    {
+      "truth": "帮",
+      "prediction": "帮",
+      "trial_id": "SEM-016",
+      "session_id": "S2"
+    },
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-017",
+      "session_id": "S2"
+    },
+    {
+      "truth": "帮",
+      "prediction": "帮",
+      "trial_id": "SEM-018",
+      "session_id": "S2"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-019",
+      "session_id": "S3"
+    },
+    {
+      "truth": "帮",
+      "prediction": "水",
+      "trial_id": "SEM-020",
+      "session_id": "S3"
+    },
+    {
+      "truth": "帮",
+      "prediction": "帮",
+      "trial_id": "SEM-021",
+      "session_id": "S3"
+    },
+    {
+      "truth": "帮",
+      "prediction": "帮",
+      "trial_id": "SEM-022",
+      "session_id": "S3"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-023",
+      "session_id": "S3"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-024",
+      "session_id": "S3"
+    },
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-025",
+      "session_id": "S3"
+    },
+    {
+      "truth": "水",
+      "prediction": "歇",
+      "trial_id": "SEM-026",
+      "session_id": "S3"
+    },
+    {
+      "truth": "水",
+      "prediction": "水",
+      "trial_id": "SEM-027",
+      "session_id": "S3"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-028",
+      "session_id": "S4"
+    },
+    {
+      "truth": "歇",
+      "prediction": "歇",
+      "trial_id": "SEM-029",
+      "session_id": "S4"
+    }
+  ],
+  "training": "Each held-out model fits scaler/PCA/classifier only on training sessions. Optional hard examples found only inside training sessions. Final model refit on all snapshot records.",
+  "weights_sha256": "6962949d0a913bb746c104143587b57d84b5d2fcf989c493a3908dc451e1fbf2",
+  "search_attempts": 13625,
+  "independent_validation": "pending new session",
+  "weight_file": "model.joblib",
+  "trial_id_note": "试次编号按原报告预测行顺序生成。同一会话用相同编号。model.joblib 是候选的完整数据拟合权重，留出计分使用各折训练所得模型。"
+}

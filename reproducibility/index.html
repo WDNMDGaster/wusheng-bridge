@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无声之桥｜三类需求演示</title>
+<style>
+body{max-width:42rem;margin:10vh auto;padding:0 1.25rem;color:#152830;background:#f6f9f9;font:1.05rem/1.65 system-ui,sans-serif}
+button{background:#125954;color:white;border:0;padding:.7rem 1rem;font:inherit;cursor:pointer}
+output{display:block;font-size:1.35rem;margin-top:1rem}
+</style>
+<h1>无声之桥</h1>
+<p>向候选 13624 输入一段 300 Hz、四导联、3 秒的模拟信号，查看模型在饮水、求助、休息中给出的分类。模拟信号没有真实意图标签。</p>
+<button id="run">生成模拟信号并分类</button>
+<output id="result" aria-live="polite">等待运行</output>
+<script>
+const button = document.getElementById("run");
+const result = document.getElementById("result");
+button.onclick = async () => {
+  button.disabled = true;
+  try {
+    const response = await fetch("/predict");
+    if (!response.ok) throw new Error(response.status);
+    const {label, score, seed} = await response.json();
+    result.textContent = label + " · 模型分数 " + score.toFixed(3) + " · 随机种子 " + seed;
+  } catch {
+    result.textContent = "运行失败，请检查本地服务。";
+  } finally {
+    button.disabled = false;
+  }
+};
+</script>
+</html>
